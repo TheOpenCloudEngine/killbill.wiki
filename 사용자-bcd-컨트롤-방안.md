@@ -37,9 +37,9 @@ IllegalStateException("Should return a valid EntitlementState")
 
 ## 운용
 
-1.구독주기 룰을 SUBSCRIPTION  모드 로만 설정해 쓰도록한다.
-2.uengine billing ui 에서 사용자 bcd 변경 요청을 할 경우, 사용자의 모든 구독에 대하여 bcd 를 변경한다.
-3.uneinge billing ui 에서 한개 구독 bcd 만 변경 요청 할 경우, 그대로 killbill api 를 사용해 해당 구독건 bcd 변경.
+1. 구독주기 룰을 SUBSCRIPTION  모드 로만 설정해 쓰도록한다.
+2. uengine billing ui 에서 사용자 bcd 변경 요청을 할 경우, 사용자의 모든 구독에 대하여 bcd 를 변경한다.
+3. uneinge billing ui 에서 한개 구독 bcd 만 변경 요청 할 경우, 그대로 killbill api 를 사용해 해당 구독건 bcd 변경.
 
 
 
