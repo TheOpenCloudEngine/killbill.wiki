@@ -51,6 +51,6 @@ or
  - Blocks: The consumable quadrants need to define blocks, which define a unit of some sort, the size/price of the block.
 
 
-
+## 초기 버젼 목표는 Consumable in arrear 을 지원하도록 코딩한다.
 
 
