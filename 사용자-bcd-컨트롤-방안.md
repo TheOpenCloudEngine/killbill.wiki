@@ -26,6 +26,17 @@ test case)
 2. 구독의 BCD 를 모두 10일로 조정
    - 인보이스가 10일날 두 구독건을 포함하여 하나로 발생.
 
+test case2)
+
+1. ADD_ON 의 billingAlignmentCase 를 BUNDLE 로 설정
+2. 15 bcd 로 BASE 를 구독후 ADD_ON 을 뒤이어 구독.
+3. BASE 만 bcd 를 05 일로 변경
+
+ - 인보이스 발행 날짜 05일로 동일하지만, ADD_ON 은 15 ~ 15 까지의 사용분이, BASE 는 05~05 사용분이 나감: 결제 주기 불일치. 
+
+3. BASE 와 ADD_ON 모두 bcd 를 05 일로 변경
+
+ - 인보이스가 05 일날 ADD_ON 포함하여 나가고 사용 주기도 정상적 출력.
 
 ## 운용시 제약.
 
